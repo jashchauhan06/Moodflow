@@ -1,0 +1,150 @@
+.advanced-emotion-detector {
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 16px 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.emotion-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.emotion-emoji {
+  font-size: 2rem;
+}
+
+.emotion-title {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.emotion-variant {
+  margin-left: 8px;
+  font-size: 0.9rem;
+  color: #6b7280;
+  font-weight: normal;
+}
+
+.confidence-scores {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.confidence-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.confidence-label {
+  width: 100px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+.confidence-track {
+  flex: 1;
+  height: 24px;
+  background: #f3f4f6;
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+}
+
+.confidence-fill {
+  height: 100%;
+  border-radius: 12px;
+  transition: width 0.5s ease;
+}
+
+.confidence-value {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #1f2937;
+}
+
+.emotion-intensity {
+  margin-top: 20px;
+}
+
+.emotion-intensity label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+.intensity-bar {
+  height: 8px;
+  background: #f3f4f6;
+  border-radius: 4px;
+  position: relative;
+  overflow: hidden;
+}
+
+.intensity-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.5s ease;
+}
+
+.intensity-value {
+  position: absolute;
+  right: 0;
+  top: -20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #1f2937;
+}
+
+/* Dark mode styles */
+body.dark-mode .advanced-emotion-detector {
+  background: #1f2937;
+}
+
+body.dark-mode .emotion-title {
+  color: #f3f4f6;
+}
+
+body.dark-mode .emotion-variant {
+  color: #9ca3af;
+}
+
+body.dark-mode .confidence-label {
+  color: #d1d5db;
+}
+
+body.dark-mode .confidence-track {
+  background: #111827;
+}
+
+body.dark-mode .confidence-value {
+  color: #f3f4f6;
+}
+
+body.dark-mode .emotion-intensity label {
+  color: #d1d5db;
+}
+
+body.dark-mode .intensity-bar {
+  background: #111827;
+}
+
+body.dark-mode .intensity-value {
+  color: #f3f4f6;
+} 

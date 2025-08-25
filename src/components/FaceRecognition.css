@@ -1,0 +1,73 @@
+.face-recognition {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.camera-container {
+  position: relative;
+  width: 320px;
+  height: 240px;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #000;
+}
+
+.camera-container video,
+.camera-container canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.camera-toggle {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.2s;
+}
+
+.camera-toggle:hover {
+  background-color: #0056b3;
+}
+
+.camera-toggle:active {
+  transform: scale(0.98);
+}
+
+.emotion-stats {
+  width: 100%;
+  max-width: 320px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.emotion-stats h4 {
+  margin: 0 0 0.5rem 0;
+  color: #333;
+  font-size: 1rem;
+}
+
+.emotion-stats ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.emotion-stats li {
+  padding: 0.25rem 0;
+  font-family: monospace;
+  font-size: 0.9rem;
+  color: #555;
+} 

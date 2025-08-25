@@ -1,0 +1,70 @@
+.auth-buttons-container {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin: 15px;
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  z-index: 1000;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  margin-right: 10px;
+  font-size: 14px;
+}
+
+.profile-pic {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #8b5cf6;
+}
+
+.avatar-placeholder {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #8b5cf6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.greeting {
+  white-space: nowrap;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .auth-buttons-container {
+    gap: 10px;
+    margin: 10px;
+  }
+  
+  .greeting {
+    display: none; /* Hide greeting on small screens */
+  }
+  
+  /* Make buttons smaller on mobile */
+  .custom-button {
+    padding: 6px 12px !important;
+    font-size: 14px !important;
+  }
+  
+  /* Stack buttons vertically on very small screens */
+  @media (max-width: 350px) {
+    .auth-buttons-container {
+      flex-direction: column;
+      align-items: flex-end;
+    }
+  }
+} 
